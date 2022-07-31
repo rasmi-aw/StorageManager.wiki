@@ -42,7 +42,7 @@ Save a file using its url
 Copy a file into a specefic directory
  String text = saver.save(new File(txtUrl), "StorageManager/demo/Demo/newdir", "file.txt");
 
-Other saving methods can be found in FileSaverClass
+Other saving methods can be found in FileSaver class
 
 === 2.2 ProgressCallback
 Some file saving tasks can take too much time, thus for the user needs some update on the current state of the operation, for example after performing an http call and get a file as a response, we need to show download progress to the user, and this can be done using ProgressCallback interface
