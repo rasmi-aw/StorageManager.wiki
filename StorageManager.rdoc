@@ -79,6 +79,14 @@ Sometimes a file needs a random name with extension to be saved, StorageUtils cl
 
 A lot of other features an be found in StorageUtils.
 
+=== Short expression
+All the set methods return the FileSaver instance, so for a better code appearance you might want to use this short expression.
+ FileSaver
+           .get()
+           .setProgressCallBack(...)
+           .setInputLength(...)
+           .save(...);
+
 == Demo
 To see real examples you can download demo project from the link below  
 https://github.com/rasmi-aw/StorageManager/tree/master/demo/Demo
